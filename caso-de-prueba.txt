@@ -453,6 +453,99 @@ BVA-EDAD-08
 
 3. Transición de Estado – Login con bloqueo
 
+ID
+TE-LOGIN-01
+              *Titulo: Secuencia: Login correcto desde LoggedOut
+			  *Categoria:	Transición de Estado
+			  *Descripcion:
+			   Validar transición de LoggedOut a LoggedIn con credenciales válidas.
+			  *Pre-condicion:
+			   Usuario en estado LoggedOut (sin sesión).
+			  *Pasos:
+			   1) Ingresar username 2) Ingresar password 3) Click Login
+			  *Datos:
+			   Username=tomsmith;
+			   Password=SuperSecretPassword!
+			   *Resultado esperado:
+			   Se inicia sesión y el usuario queda en estado LoggedIn.
+			   *Resultado obtenido:
+			   "Se reinicia la pagina y aparece un cartel verde que dice :""You logged into a secure area!"" y abajo dice ""Secure Area. Welcome to the Secure Area. When you are done click logout below."" Y abajo un boton de que dice ""Logout"""
+			   *Prioridad: P1
+			   *Severidad:Alta
+			   *Estado:Diseñado
+ID
+TE-LOGIN-02
+            *Titulo: Secuencia: 1 intento inválido permanece LoggedOut
+			*Categoria: Transición de Estado
+			*Descripcion:Validar que un intento fallido no cambia a LoggedIn y mantiene LoggedOut.
+			*Pasos:	Usuario LoggedOut.	1) Ingresar username 2) Ingresar password inválida 3) Click Login
+			*Datos:	Username=tomsmith; Password=WrongPass1
+			*Resultado esperado:Se muestra error y el estado permanece LoggedOut.
+			*Resultado obtenido: Aparece un cartel rojo que dice "Your password is invalid"
+			*Prioridad: P1
+			*Severidad: Media
+			*Estado:Diseñado
+ID
+TE-LOGIN-03
+             *Titulo: Secuencia: 2 intentos inválidos consecutivos
+			 *Categoria: Transición de Estado
+			 *Descripción:Validar que tras 2 fallos sigue LoggedOut (aún no bloqueado).
+			 *Pre-condición:	Usuario LoggedOut.
+			 *Pasos:
+			 1) Intento inválido 1 2) Intento inválido 2
+			 *Datos de prueba:
+			 Username=tomsmith; Password=WrongPass1 (x2)
+			 *resultado esperado:
+			 En ambos intentos: error y estado LoggedOut.
+			 *Resultado obtenido:
+			 Aparece un cartel rojo que dice "Your password is invalid"
+			 *Prioridad: P2
+			 *Severidad: Media
+			 *Estado: Diseñado
+ID
+TE-LOGIN-04
+             *Titulo:	 Secuencia: 3 intentos inválidos -> Locked
+			 *Categoria: Transición de Estado
+			 *Descripción:Validar bloqueo luego de 3 intentos fallidos seguidos.
+			 *Pre-condicion:	Usuario LoggedOut; contador de intentos en 0.
+			 *Pasos :1) Intento inválido 1 2) Intento inválido 2 3) Intento inválido 3
+			 *Datos de prueba:
+			 Username=tomsmith; Password=WrongPass1 (x3)
+			 *Resultado esperado:Luego del 3er fallo: estado Locked y no permite nuevos logins.
+			 *Resultado obtenido:	Aparece un cartel rojo que dice "Your password is invalid"
+			 *Prioridad: P1
+			 *Severidad:Alta
+			 *Estado: Diseñado
+ID
+TE-LOGIN-05
+             *Titulo: Secuencia: tras Locked intentar login correcto sigue Locked
+			 *Catgoria:Transición de Estado
+			 *Descripcion:Validar que estando bloqueado, un login correcto no desbloquea.
+			 *Pre-condicion: Estado Locked alcanzado.
+			 *Pasos: 1) Ingresar credenciales válidas 2) Click Login
+			 *Datos de prueba:Username=tomsmith; Password=SuperSecretPassword!
+			 *Resultado esperado: El sistema mantiene Locked y niega acceso.
+			 *Resultado obtenido:Tras mas de tres intentos me permite seguir probando solo aparece un cartel que dice ""Your password is invalid"
+			 *Prioridad: P1
+			 *Severidad: Alta
+			 *Estado: Diseñado
+
+ID
+TE-LOGIN-06
+             *Titulo: Secuencia: Login correcto + Logout vuelve a LoggedOut
+			 *Categoria: Transición de Estado
+			  *Descripcion: Validar transición LoggedIn -> LoggedOut mediante logout.
+			 *Pre-condicion:Usuario LoggedIn.
+			 *Pasos:	1) Click Logout 2) Verificar pantalla de login/estado
+			  *Datos de prueba: N/A
+			 *Resultado esperado:Se cierra sesión y vuelve al estado LoggedOut.
+			 *Resultado obtenido: Se reinicia la pagina y aparece en "Secure Area" al hacer click en el boton de "Logout" te redirecciona a Login page.
+			 *Prioridad:P1
+			 *Severidad:Media
+			 *Estado:Diseñado
+
+
+
 
 
 
