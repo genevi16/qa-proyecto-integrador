@@ -1,0 +1,1 @@
+Este repositorio contiene casos de prueba, matriz de trazabilidad y evidencias del proyecto X.
