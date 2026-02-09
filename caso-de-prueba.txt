@@ -170,10 +170,8 @@ EP-REG-07
 			*Resultado obtenido:
 			Registro existoso, se muestra un anuncio de color verde que dice :"Registration is successful"
 			*Prioridad:	P1
-			*Severidad:
-			Alta
-			*Estado:
-			Diseñado
+			*Severidad: Alta
+			*Estado:Diseñado
 
 ID
 EP-REG-08
@@ -196,12 +194,9 @@ EP-REG-08
 		  Se muestra error indicando que password debe contener número.
 		  *Resultado obtenido:
 		  Se muestra un cartel den rojo que dice :"InvalidPasswordException: Password did not conform with policy: Password must have uppercase characters"
-		  *Prioridad:
-		  P1
-		  *Severidad:
-		  Alta
-		  *Estado:
-          Diseñado.
+		  *Prioridad:P1
+		  *Severidad:Alta
+		  *Estado:Diseñado.
 
 ID
 EP-REG-09
@@ -223,12 +218,9 @@ EP-REG-09
 		   Se muestra error de formato de email.
 		   *Resultado obtenido:
 		   se muestra un cartel de color verde que dice"Registration is successful"
-		   *Prioridad:
-		   P1
-		   *Severidad:
-		   Media
-		   *Estado:
-		   Diseñado
+		   *Prioridad:P1
+		   *Severidad:Media
+		   *Estado:Diseñado
 
 ID
 EP-REG-10
@@ -251,12 +243,9 @@ EP-REG-10
 		   Se muestra error de formato de email.
 		   *Resultado obtenido:
 		   Se muestra un cartel en rojo que dice :"UsernameExistsException: User already exists"
-		   *Prioridad:
-		   P1
-		   *Severidad:
-		   Alta
-		   *Estado:
-		   Diseñado
+		   *Prioridad:P1
+		   *Severidad:Alta
+		   *Estado:Diseñado
 
 2. Análisis de Valores Límite (BVA) – Formulario de edad
 
@@ -279,10 +268,8 @@ BVA-EDAD-01
 		   *Resultado obtenido:
 		   Se muestra un cartel en el campo de edad que dice "Value must be greater or equal to 18"
 		   *Prioridad:	P1
-		   *Severidad:
-		   Alta
-		   *Estado:
-		   Diseñado
+		   *Severidad:Alta
+		   *Estado:Diseñado
 
 ID
 BVA-EDAD-02
