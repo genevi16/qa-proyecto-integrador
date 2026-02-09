@@ -25,12 +25,9 @@ EP-REG-01	Registro exitoso con datos válidos
            *Resultado Obtenido:
            Registro existoso,
            se muestra un anuncio de color verde que dice :"Registration is successful"
-           *Prioridad:
-           P1
-           *Severidad:
-           alta
-           *Estado:
-           Diseñado.
+           *Prioridad:P1
+           *Severidad:alta
+           *Estado: Diseñado.
 
            ID
 EP-REG-02
