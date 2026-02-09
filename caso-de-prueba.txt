@@ -50,12 +50,9 @@ EP-REG-02
 		   Se muestra error de validación para username (mínimo 5).
 		   *Resultado obtenido:
 		   Se muestra un anuncio que dice que el usuario ya existe   color rojo:"UsernameExistsException: User already exists"
-		   *Prioridad:
-		   P1
-		   *Severidad:
-		   Media
-		   *Estado:
-		   Diseñado
+		   *Prioridad:P1
+		   *Severidad: Media
+		   *Estado: Diseñado
 
 		   ID
 EP-REG-03
@@ -78,12 +75,9 @@ EP-REG-03
 		   Se muestra error de validación para username (máximo 15).
 		   *Resultado Obtenido:
 		   Se muestra un anuncio que dice que el usuario ya existe   color rojo:"UsernameExistsException: User already exists"
-		   *Prioridad:
-		   P1
-		   *Severidad:
-		   Media
-		   *Estado:
-		   Diseñado.
+		   *Prioridad:P1
+		   *Severidad:Media
+		   *Estado:Diseñado.
 
 		   ID
 EP-REG-04
@@ -103,19 +97,16 @@ EP-REG-04
 		   Se muestra error de campo requerido para username.
 		   *Resultado obtenido:
 		   Al intentar hacer click se bloquea la opción Register apareciendo un simbolo de stop en vez del cursor cuando colocas el cursor sobre el boton
-		   *Prioidad:
-		   P1
-		   *Severidad:
-		   Media
-		   *Estado:
-		   Diseñado.ID
+		   *Prioidad: P1
+ 	       *Severidad:Media
+ID		   *Estado:Diseñado.
 EP-REG-05
-           ID
+
 		   EP-REG-05
 		   *Titulo:
 		   Registro válido con username en límite inferior (5)
 		   *Categoría:
-		   EP
+           EP
 		   *Descripción:
 		   Validar registro cuando username tiene exactamente 5 caracteres.
 		   *Pre-condiciones:
@@ -128,12 +119,9 @@ EP-REG-05
 		   Registro exitoso.
 		   *Resultado obtenido:
 		   Registro existoso, se muestra un anuncio de color verde que dice :"Registration is successful"
-		   *Prioridad:
-		   P2
-		   *Severidad:
-		   Baja
-		   *Estado:
-		   Diseñado
+		   *Prioridad:P2
+		   *Severidad:Baja
+		   *Estado:Diseñado
 ID
 EP-REG-06
             *Titulo:
